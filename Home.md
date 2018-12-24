@@ -23,4 +23,13 @@ Standard Description
 802.1Qci         Per-stream filtering and policing
 
 
+TSN advantages:
+1. Latency is guaranteed through switched networks
+2. Critical and non-critical traffic can be converged
+3. Higher layer protocols can share the network infrastructure with real-time control traffic
+4. Components can be added to real-time system without network or equipment alterations
+5. Faults can be diagnosed and repaired faster because of more precise information on their source
+
+
+
 
