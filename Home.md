@@ -16,6 +16,7 @@ Standard Description
 
 802.1Qbu         Frame pre-emption
 
+
 802.1Qcc         Enhancements and improvements for stream reservation
 
 802.1Qch         Cyclic queuing and forwarding
@@ -31,5 +32,8 @@ TSN advantages:
 5. Faults can be diagnosed and repaired faster because of more precise information on their source
 
 
+QCC, cut-through specs.
+http://www.doc88.com/p-1166986213892.html
 
-
+Qbu and Qbv
+http://www.doc88.com/p-6641594481662.html
