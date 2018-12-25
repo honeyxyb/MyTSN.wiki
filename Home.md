@@ -32,6 +32,11 @@ TSN advantages:
 5. Faults can be diagnosed and repaired faster because of more precise information on their source
 
 
+https://baike.baidu.com/item/%E6%97%B6%E6%95%88%E6%80%A7%E7%BD%91%E7%BB%9C/22388324
+
+OPC UA TSN是工业互联网的基础
+http://www.gongkong.com/news/201803/376864.html
+
 QCC, cut-through specs.
 http://www.doc88.com/p-1166986213892.html
 
