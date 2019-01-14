@@ -1,0 +1,1 @@
+http://processors.wiki.ti.com/index.php/TI81XX_PSP_ETHERNET_Switch_User_Guide#IEEE_1588.2F802.1AS_PTP_Support
